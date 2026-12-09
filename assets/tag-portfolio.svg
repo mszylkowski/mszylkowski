@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="38" viewBox="0 0 208 38" role="img" aria-label="Portfolio: mszylkowski.web.app">
+  <rect x="0" y="0" width="208" height="38" rx="19" fill="#FBBC04" />
+  <!-- Globe icon -->
+  <g transform="translate(14, 10)" fill="none" stroke="#202124" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="9" cy="9" r="7.5" />
+    <ellipse cx="9" cy="9" rx="3.4" ry="7.5" />
+    <line x1="1.8" y1="9" x2="16.2" y2="9" />
+  </g>
+  <text x="40" y="19" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#202124">mszylkowski.web.app</text>
+</svg>
