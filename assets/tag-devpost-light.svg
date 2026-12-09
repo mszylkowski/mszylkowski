@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="38" viewBox="0 0 174 38" role="img" aria-label="Devpost — 5 Won">
+  <rect x="0" y="0" width="174" height="38" rx="19" fill="#F8F9FA" />
+  <g transform="translate(13, 10)">
+    <polygon points="4.5,1 13.5,1 18,9 13.5,17 4.5,17 0,9" fill="#003E54" />
+    <path d="M6.2 5.2h2.7c2.1 0 3.5 1.4 3.5 3.8s-1.4 3.8-3.5 3.8H6.2V5.2zm1.8 1.5v4.6h.8c1.1 0 1.8-.8 1.8-2.3s-.7-2.3-1.8-2.3H8z" fill="#FFFFFF" />
+  </g>
+  <text x="39" y="19" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#202124">Devpost</text>
+  <rect x="104" y="9" width="58" height="20" rx="10" fill="#FBBC04" />
+  <text x="133" y="19" dominant-baseline="central" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.4" fill="#202124">5 WON</text>
+</svg>
