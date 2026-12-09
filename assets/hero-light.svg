@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Matias Szylkowski — Technical Lead (Software Engineer) at Google">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="898" height="218" rx="24" />
+    </clipPath>
+  </defs>
+  <rect x="1" y="1" width="898" height="218" rx="24" fill="#F8F9FA" stroke="#E8EAED" stroke-width="1.5" />
+  <g clip-path="url(#card-clip)">
+    <!-- Subtle decorative ring matching mszylkowski.web.app .hero-decoration -->
+    <circle cx="835" cy="110" r="130" fill="none" stroke="#FBBC04" stroke-width="34" opacity="0.16" />
+    <circle cx="835" cy="110" r="70" fill="none" stroke="#FBBC04" stroke-width="2" opacity="0.28" />
+  </g>
+
+  <!-- Accent badge -->
+  <rect x="44" y="34" width="174" height="28" rx="14" fill="#FBBC04" />
+  <text x="131" y="52.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.1" fill="#202124">SOFTWARE ENGINEER</text>
+
+  <!-- Name -->
+  <text x="44" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.2" fill="#202124">Matias Szylkowski</text>
+
+  <!-- Tagline -->
+  <text x="44" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#5F6368">
+    <tspan fill="#202124" font-weight="600">Technical Lead</tspan>
+    <tspan> at </tspan>
+    <tspan fill="#202124" font-weight="600">Google</tspan>
+    <tspan>  ·  </tspan>
+    <tspan fill="#202124" font-weight="600">MS &amp; BS</tspan>
+    <tspan> @ Georgia Tech (4.0)  ·  </tspan>
+    <tspan fill="#202124" font-weight="600">3× IMO</tspan>
+    <tspan> (Uruguay)</tspan>
+  </text>
+
+  <!-- Location -->
+  <circle cx="49" cy="180" r="3.5" fill="#FBBC04" />
+  <text x="62" y="184.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#5F6368">New York  ·  Atlanta  ·  Montevideo</text>
+</svg>
