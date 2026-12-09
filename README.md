@@ -22,7 +22,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/scorecards-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/scorecards-light.svg" />
-    <img alt="Quick Facts: 6+ Years at Google, 4.0 Georgia Tech GPA, 5 International Math Medals, 5 Hackathons Won, 15+ Open Source Projects" src="./assets/scorecards-light.svg" width="100%" />
+    <img alt="Quick Facts: 6+ Years at Google, 4.0 Georgia Tech GPA, 5 International Math Medals, 5 Hackathons Won, 20+ Open Source Projects" src="./assets/scorecards-light.svg" width="100%" />
   </picture>
 </p>
 
@@ -38,15 +38,15 @@ Learn more in my portfolio at **[mszylkowski.web.app](https://mszylkowski.web.ap
 | :--- | :--- | :--- |
 | **[neural-knights](https://github.com/mszylkowski/neural-knights)** | Deep learning chess engine built in **PyTorch**, trained on millions of Lichess games for human-like play. | ![Stars](https://img.shields.io/github/stars/mszylkowski/neural-knights?style=flat-square&color=FBBC04) · [Lichess Bot](https://lichess.org/@/NeuralKnight1500) |
 | **[searchindocs](https://github.com/mszylkowski/searchindocs)** | Local CPU/GPU document question-answering (RAG) Web UI powered by **Llama 2**, LangChain, and Flask with direct PDF `#page=` citations. | ![Stars](https://img.shields.io/github/stars/mszylkowski/searchindocs?style=flat-square&color=FBBC04) |
-| **[typhon-go](https://github.com/mszylkowski/typhon-go)** | 1st-place Google NYC 2021 **Battlesnake AI** in **Go** using Minimax with alpha-beta pruning, Voronoi flood-fill, and genetic tuning. | ![Stars](https://img.shields.io/github/stars/mszylkowski/typhon-go?style=flat-square&color=FBBC04) · [Finals Replay](https://play.battlesnake.com/g/df71c815-18d5-4478-913d-c52944ed8e4a/?title=Top%204%20-%20Match%201) |
 | **[rich-text-3d-godot](https://github.com/mszylkowski/rich-text-3d-godot)** | Performant 3D `RichTextLabel` node with full BBCode support, custom fonts, and spatial typography for **Godot 4** (`GDScript`). | ![Stars](https://img.shields.io/github/stars/mszylkowski/rich-text-3d-godot?style=flat-square&color=FBBC04) · [Godot Asset Library](https://store-beta.godotengine.org/asset/mszylkowski/richtext3d/) |
 | **[youwillcrash-godot](https://github.com/mszylkowski/youwillcrash-godot)** | Fast-paced, ad-free arcade obstacle-avoidance game built in **Godot** with custom shaders and dynamic difficulty scaling. | ![Stars](https://img.shields.io/github/stars/mszylkowski/youwillcrash-godot?style=flat-square&color=FBBC04) · [Google Play](https://play.google.com/store/apps/details?id=com.montevisoft.youwillcrash) |
 | **[vscode-materialsymbols](https://github.com/mszylkowski/vscode-materialsymbols)** | Complete **Google Material Symbols** rounded product icon theme for **Visual Studio Code**. | ![Installs](https://img.shields.io/visual-studio-marketplace/i/mszylkowski.materialsymbols?style=flat-square&color=FBBC04) · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=mszylkowski.materialsymbols) |
+| **[agents](https://github.com/mszylkowski/agents)** | Personal AI coding agent plugins and skills for hobby projects (`eng-flows` & `godot`, installable via `npx skills add`). | ![Stars](https://img.shields.io/github/stars/mszylkowski/agents?style=flat-square&color=FBBC04) |
 | **[.nvim](https://github.com/mszylkowski/.nvim)** | Modular, low-latency **Neovim** configuration in Lua with LSP, Treesitter, and fuzzy finding. | ![Stars](https://img.shields.io/github/stars/mszylkowski/.nvim?style=flat-square&color=FBBC04) |
 | **[musiclights](https://github.com/mszylkowski/musiclights)** | Lightweight, zero-dependency, tree-shakeable **TypeScript** HTML5 Canvas music visualizer library. | ![Stars](https://img.shields.io/github/stars/mszylkowski/musiclights?style=flat-square&color=FBBC04) |
 | **[ChessWeb](https://github.com/mszylkowski/ChessWeb)** | Browser chess opening explorer running **Stockfish 15 WASM** with interactive move trees and Wikipedia opening notes. | ![Stars](https://img.shields.io/github/stars/mszylkowski/ChessWeb?style=flat-square&color=FBBC04) |
 
-> **Other shipped web apps & AI builds** (featured on [mszylkowski.web.app/projects](https://mszylkowski.web.app/projects)): **[SzTools](https://sztools.web.app)** (minimalist web utilities), **[LastDJ](https://lastdj.web.app)** (browser DJ mixer with BPM/key matching & phone remote), **LastMoney**, and **AllGames**.
+> **Other shipped web apps & AI builds** (featured on [mszylkowski.web.app/projects](https://mszylkowski.web.app/projects)): **[SzTools](https://sztools.web.app)** (minimalist web utilities), **[LastDJ](https://lastdj.web.app)** (browser DJ mixer with BPM/key matching & phone remote), **TyphonGo** (1st place Battlesnake AI at Google NYC), **LastMoney**, and **AllGames**.
 
 ## Tech Stack
 
